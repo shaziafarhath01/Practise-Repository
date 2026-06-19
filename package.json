@@ -1,0 +1,17 @@
+{
+  "name": "practice_opencart_webframework_pw",
+  "version": "1.0.0",
+  "description": "This is the open cart web app framework using POM",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "Naveen Automation Labs",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0"
+  }
+}
